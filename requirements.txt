@@ -1,0 +1,7 @@
+aws-cdk-lib>=2.171.0
+constructs>=10.0.0
+boto3>=1.34.0
+
+# Optional: for local testing of your infrastructure code
+pytest>=8.0.0
+moto[dynamodb]  # For mocking DynamoDB
